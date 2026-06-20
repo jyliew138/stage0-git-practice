@@ -1,2 +1,3 @@
 Today I started learning Git.
 Git can track changes to files
+I am learning how Git branches work.
