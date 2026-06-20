@@ -1,1 +1,2 @@
 Today I started learning Git.
+Git can track changes to files
